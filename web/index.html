@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>ZeroWaste Router — Material Sorting &amp; Surplus Food Rescue</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="pill">Arbiter Hacks V1 · Theme Track: Rethinking Waste</span>
+    <h1>ZeroWaste Router</h1>
+  </header>
+  <main class="wrap">
+    <section class="card" aria-labelledby="sort-h">
+      <h2 id="sort-h">Contamination-Safe Material Sorting Advisor</h2>
+      <form id="sort-form" class="row">
+        <label for="item-desc">Item description</label>
+        <input id="item-desc" type="text" required value="greasy pizza box">
+        <label for="item-kg">Weight (kg)</label>
+        <input id="item-kg" type="text" inputmode="decimal" value="0.5">
+        <button type="submit" class="btn-primary">Classify Stream</button>
+      </form>
+      <div id="sort-out" class="box">Enter an item (e.g. "greasy pizza box", "lithium battery", "aluminum soda can").</div>
+    </section>
+
+    <section class="card" aria-labelledby="food-h">
+      <h2 id="food-h">Cold-Chain Surplus Food Rescue Dispatch</h2>
+      <p id="food-summary" class="muted"></p>
+      <div tabindex="0" role="region" aria-labelledby="food-h" class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Batch</th><th>Donor</th><th>Shelter</th><th>Routed (kg)</th><th>Dist (km)</th><th>Cold Chain</th></tr>
+          </thead>
+          <tbody id="food-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
